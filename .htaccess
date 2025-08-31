@@ -1,0 +1,26 @@
+# Ensure correct content types for static site
+AddDefaultCharset UTF-8
+
+# HTML
+AddType text/html .html .htm
+
+# Stylesheets
+AddType text/css .css
+
+# JavaScript
+AddType application/javascript .js
+
+# Images and icons
+AddType image/svg+xml .svg
+AddType image/x-icon .ico
+
+# Fonts
+AddType font/woff2 .woff2
+AddType font/woff .woff
+AddType application/font-woff .woff
+
+# Default index file
+DirectoryIndex index.html index.htm
+
+# Disable directory listing
+Options -Indexes
